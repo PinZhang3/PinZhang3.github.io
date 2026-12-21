@@ -4,6 +4,13 @@ title: Gallery
 permalink: /Gallery/
 weight: 6
 ---
+
+<p style="float: left; font-size: 9pt; text-align: center; width: 70%; margin-right: 1%; margin-bottom: 0.5em;"><img src="/assets/gallery/china-rock-2026.jpg" style="width: 100%; border: 2px solid black;" alt="Group photo at CHINA ROCK 2026"><font size="3">CHINA ROCK 2026</font></p>
+<p style="clear: both;"></p>
+
+<p style="float: left; font-size: 9pt; text-align: center; width: 70%; margin-right: 1%; margin-bottom: 0.5em;"><img src="/assets/gallery/outdoor-group-gathering.jpg" style="width: 100%; border: 2px solid black;" alt="Group photo at an outdoor gathering"><font size="3">Outdoor group gathering</font></p>
+<p style="clear: both;"></p>
+
 <p style="float: left; font-size: 9pt; text-align: center; width: 70%; margin-right: 1%; margin-bottom: 0.5em;"><img src="/assets/gallery/2026-10.jpg" style="width: 100%; border: 2px solid black;" alt="Group at the CFI Annual Symposium 2026"><font size="3">CFI Annual Symposium 2026, Oct 2026</font></p>
 <p style="clear: both;"></p>
 
@@ -20,4 +27,4 @@ weight: 6
 <p style="clear: both;">  
   
 <p style="float: left; font-size: 9pt; text-align: center; width: 70%; margin-right: 1%; margin-bottom: 0.5em;"><img src="/assets/gallery/2025-03.jpg" style="width: 100%; border: 2px solid black;"><font size="3">Bukit Timah Hiking, Mar 2025</font></p>
-<p style="clear: both;">  
+<p style="clear: both;">
