@@ -117,7 +117,7 @@ weight: 3
   <!-- Student 1 -->
   <div style="flex: 1; min-width: 250px;">
     <h3 style="margin-bottom:0;">
-      <a href="https://scholar.google.com/citations?view_op=list_works&hl=en&user=YCt0D2QAAAAJ&inst=3212728378801010220"
+      <a href="https://scholar.google.com/citations?hl=en&user=Nq-pDVIAAAAJ&view_op=list_works&sortby=pubdate"
          target="_blank"
          rel="noopener noreferrer"
          style="color:#2a7ae2; text-decoration:none;">
