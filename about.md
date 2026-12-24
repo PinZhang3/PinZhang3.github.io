@@ -6,7 +6,7 @@ weight: 1
 ---
 # About Our Group
 
-Our research focuses on geomechanics, computational granular mechanics and physical AI, aiming to advance smart, resilient and sustainable geo-infrastructure.
+Our research lies in the area of resilient and intelligent geotechnics, with a particular focus on understanding the behaviour of geomaterials under climate-induced environmental and loading conditions, and developing advanced computational and AI-enabled solutions for geo-infrastructure, particularly underground infrastructure.
 
 # Contact Us
 
