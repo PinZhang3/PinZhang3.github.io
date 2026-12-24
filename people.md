@@ -106,6 +106,37 @@ weight: 3
          target="_blank"
          rel="noopener noreferrer"
          style="color:#2a7ae2; text-decoration:none;">
+        Michael Brilliant Bunardi
+      </a>
+    </h3>
+    <h5 style="margin-top:0; margin-bottom:0;">Topic: Coastal geotechnics</h5>
+    <h5 style="margin-top:0; margin-bottom:0;">01/2027–Present: Ph.D at NUS</h5>
+    <h5 style="margin-top:0; margin-bottom:0;">2025: B.Sc at Bandung Institute of Technology</h5>
+  </div>
+  
+  <!-- Student 1 -->
+  <div style="flex: 1; min-width: 250px;">
+    <h3 style="margin-bottom:0;">
+      <a href="https://scholar.google.com/citations?view_op=list_works&hl=en&user=YCt0D2QAAAAJ&inst=3212728378801010220"
+         target="_blank"
+         rel="noopener noreferrer"
+         style="color:#2a7ae2; text-decoration:none;">
+        Xiujun Zhang
+      </a>
+    </h3>
+    <h5 style="margin-top:0; margin-bottom:0;">Topic: Terrain robotics</h5>
+    <h5 style="margin-top:0; margin-bottom:0;">01/2027–Present: Ph.D at NUS</h5>
+    <h5 style="margin-top:0; margin-bottom:0;">2026: M.Sc at Institute of Rock and Soil Mechanics, CAS</h5>
+    <h5 style="margin-top:0; margin-bottom:0;">2023: B.Eng at China University of Mining and Technology</h5>
+  </div>
+  
+  <!-- Student 1 -->
+  <div style="flex: 1; min-width: 250px;">
+    <h3 style="margin-bottom:0;">
+      <a href="https://scholar.google.com/citations?view_op=list_works&hl=en&user=YCt0D2QAAAAJ&inst=3212728378801010220"
+         target="_blank"
+         rel="noopener noreferrer"
+         style="color:#2a7ae2; text-decoration:none;">
         Shuchen WANG
       </a>
     </h3>
@@ -145,15 +176,15 @@ weight: 3
 <div style="display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap;">
 
   <div style="flex: 1; min-width: 250px;">
+    <h5 style="margin-bottom:0;">01/2027–Present, Ruijia Li, Tongji University</h5>
+  </div>
+  
+  <div style="flex: 1; min-width: 250px;">
     <h5 style="margin-bottom:0;">08/2026–Present, Kuo Li, China University of Mining and Technology</h5>
   </div>
   
   <div style="flex: 1; min-width: 250px;">
     <h5 style="margin-bottom:0;">03/2026–Present, Weilun SUN, Zhejiang University</h5>
-  </div>
-
-  <div style="flex: 1; min-width: 250px;">
-    <h5 style="margin-bottom:0;">01/2026–Present, Kailin DING, Southern University of Science and Technology</h5>
   </div>
 
 </div>  
@@ -180,6 +211,10 @@ weight: 3
 <div>
   
 <h2><strong>Alumni</strong></h2>
+
+  <div style="flex: 1; min-width: 250px;">
+    <h5 style="margin-bottom:0;">01/2026–12/2026, Kailin DING, Southern University of Science and Technology</h5>
+  </div>
 
   <div style="flex: 1; min-width: 250px;">
     <h5 style="margin-bottom:0;">04/2026–10/2026: Dr Jiangzhou MEI (Visiting scholar), Wuhan University</h5>
