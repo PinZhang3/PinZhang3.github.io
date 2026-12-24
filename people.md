@@ -213,7 +213,7 @@ weight: 3
 <h2><strong>Alumni</strong></h2>
 
   <div style="flex: 1; min-width: 250px;">
-    <h5 style="margin-bottom:0;">01/2026–12/2026, Kailin DING, Southern University of Science and Technology</h5>
+    <h5 style="margin-bottom:0;">01/2026–12/2026, Kailin DING (Visiting PhD student), Southern University of Science and Technology</h5>
   </div>
 
   <div style="flex: 1; min-width: 250px;">
