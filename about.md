@@ -6,7 +6,7 @@ weight: 1
 ---
 # About Our Group
 
-Our research lies in the area of resilient and intelligent geotechnics, with a particular focus on understanding the behaviour of geomaterials under climate-induced environmental and loading conditions, and developing advanced computational and AI-enabled solutions for geo-infrastructure, particularly underground infrastructure.
+We are Computational Geomechanics and Engineering (CGE) Group. Our research lies in the area of resilient and intelligent geotechnics, with a particular focus on understanding the behaviour of geomaterials under climate-induced environmental and loading conditions, and developing advanced computational and AI-enabled solutions for geo-infrastructure, particularly underground infrastructure.
 
 # Contact Us
 
