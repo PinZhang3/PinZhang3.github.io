@@ -200,9 +200,7 @@ weight: 3
 <div style="display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap;">
 
 
-  <div style="flex: 1; min-width: 250px;">
-    <h5 style="margin-bottom:0;">01/2026–Present, Assoc Prof., Pan GAO, Shanghai Maritime University</h5>
-  </div>
+
 
 </div>  
 
@@ -211,6 +209,10 @@ weight: 3
 <div>
   
 <h2><strong>Alumni</strong></h2>
+
+  <div style="flex: 1; min-width: 250px;">
+    <h5 style="margin-bottom:0;">01/2026–12/2026, Assoc Prof., Pan GAO (Visiting scholar), Shanghai Maritime University</h5>
+  </div>
 
   <div style="flex: 1; min-width: 250px;">
     <h5 style="margin-bottom:0;">01/2026–12/2026: Kailin DING (Visiting PhD student), Southern University of Science and Technology</h5>
